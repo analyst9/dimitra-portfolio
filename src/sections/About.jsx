@@ -1,3 +1,4 @@
+import { FaGraduationCap, FaChartLine, FaBrain, FaChalkboardUser } from "react-icons/fa6";
 import FadeInSection from "../components/FadeInSection";
 
 const aboutTranslations = {
@@ -20,22 +21,22 @@ const aboutTranslations = {
     ],
     cards: [
       {
-        icon: "🎓",
+        icon: FaGraduationCap,
         title: "Εκπαίδευση",
         text: "Μαθηματικά, Στατιστική και διδακτορική έρευνα.",
       },
       {
-        icon: "📊",
+        icon: FaChartLine,
         title: "Ανάλυση Δεδομένων",
         text: "Python, SQL, R, στατιστική και εξαγωγή γνώσης από δεδομένα.",
       },
       {
-        icon: "🤖",
+        icon: FaBrain,
         title: "Έρευνα στην ΤΝ",
         text: "AI in Education, Learning Analytics και ευφυή συστήματα.",
       },
       {
-        icon: "👩‍🏫",
+        icon: FaChalkboardUser,
         title: "Εκπαίδευση και Διδασκαλία",
         text: "Μαθηματικά, Πληροφορική και εκπαιδευτική τεχνολογία.",
       },
@@ -61,22 +62,22 @@ const aboutTranslations = {
     ],
     cards: [
       {
-        icon: "🎓",
+        icon: FaGraduationCap,
         title: "Education",
         text: "Mathematics, Statistics and doctoral research.",
       },
       {
-        icon: "📊",
+        icon: FaChartLine,
         title: "Data Analytics",
         text: "Python, SQL, R, statistics and data-driven insights.",
       },
       {
-        icon: "🤖",
+        icon: FaBrain,
         title: "AI Research",
         text: "AI in Education, Learning Analytics and intelligent systems.",
       },
       {
-        icon: "👩‍🏫",
+        icon: FaChalkboardUser,
         title: "Teaching",
         text: "Mathematics, Computer Science and Educational Technology.",
       },
@@ -99,11 +100,11 @@ function About({ language }) {
 
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-16 text-center">
-            <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
+            <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
               {content.label}
             </p>
 
-            <h2 className="mb-6 text-4xl font-extrabold md:text-6xl">
+            <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
               {content.title}
             </h2>
 
@@ -117,9 +118,9 @@ function About({ language }) {
               {content.stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="rounded-[28px] border border-white/10 bg-gradient-to-br from-cyan-400/[0.08] to-violet-500/[0.08] p-6"
+                  className="rounded-2xl border border-white/10 bg-gradient-to-br from-cyan-400/[0.08] to-violet-500/[0.08] p-6"
                 >
-                  <p className="bg-gradient-to-r from-cyan-300 to-violet-300 bg-clip-text text-3xl font-black text-transparent md:text-4xl">
+                  <p className="font-display text-3xl font-light text-cyan-300 md:text-4xl">
                     {stat.value}
                   </p>
                   <p className="mt-2 text-sm font-semibold leading-6 text-slate-300">
@@ -129,7 +130,7 @@ function About({ language }) {
               ))}
             </div>
 
-            <div className="rounded-[36px] border border-white/10 bg-white/[0.06] p-8 shadow-2xl backdrop-blur-xl md:p-12">
+            <div className="rounded-2xl border border-white/10 bg-white/[0.08] backdrop-blur-xl p-8 shadow-2xl backdrop-blur-xl md:p-12">
               <p className="mb-6 text-lg leading-8 text-slate-200">
                 {content.paragraph1}
               </p>
@@ -152,17 +153,17 @@ function About({ language }) {
                   group
                   relative
                   overflow-hidden
-                  rounded-[30px]
+                  rounded-2xl
                   border
                   border-white/10
-                  bg-white/[0.05]
+                  bg-white/[0.08] backdrop-blur-xl
                   p-7
                   backdrop-blur-xl
                   transition-all
                   duration-500
-                  hover:-translate-y-3
+                  hover:-translate-y-1
                   hover:border-cyan-300/40
-                  hover:shadow-[0_25px_70px_rgba(34,211,238,.18)]
+                  hover:shadow-[0_25px_70px_rgba(169,184,255,.18)]
                 "
               >
                 <div className="absolute inset-0 opacity-0 transition duration-500 group-hover:opacity-100">
@@ -172,11 +173,11 @@ function About({ language }) {
                 </div>
 
                 <div className="relative z-10">
-                  <span className="mb-5 block text-4xl transition duration-300 group-hover:scale-110">
-                    {card.icon}
+                  <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-full border border-cyan-300/30 text-lg text-cyan-300">
+                    <card.icon aria-hidden="true" />
                   </span>
 
-                  <h3 className="mb-3 text-xl font-extrabold text-white">
+                  <h3 className="mb-3 text-xl font-display font-medium text-white">
                     {card.title}
                   </h3>
 

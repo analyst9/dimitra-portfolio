@@ -44,13 +44,19 @@ function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen overflow-x-clip bg-slate-950 text-white">
+      <div className="relative min-h-screen overflow-x-clip text-white">
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[300] focus:rounded-full focus:bg-cyan-300 focus:px-5 focus:py-3 focus:font-bold focus:text-slate-950"
         >
           {language === "el" ? "Μετάβαση στο περιεχόμενο" : "Skip to content"}
         </a>
+
+        <div aria-hidden="true" className="aurora">
+          <span className="aurora-blob aurora-1" />
+          <span className="aurora-blob aurora-2" />
+          <span className="aurora-blob aurora-3" />
+        </div>
 
         <Navbar language={language} setLanguage={setLanguage} />
 

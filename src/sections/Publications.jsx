@@ -93,11 +93,11 @@ function Publications({ language }) {
 
       <div className="relative mx-auto max-w-7xl">
         <div className="mb-16 max-w-4xl">
-          <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
+          <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
             {content.label}
           </p>
 
-          <h2 className="mb-6 text-4xl font-extrabold md:text-6xl">
+          <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
             {content.title}
           </h2>
 
@@ -110,10 +110,10 @@ function Publications({ language }) {
           {content.publications.map((publication) => (
             <article
               key={publication.title}
-              className="grid gap-6 rounded-[30px] border border-white/10 bg-white/[0.05] p-7 transition duration-300 hover:border-cyan-300/30 hover:bg-white/[0.07] md:grid-cols-[120px_1fr_auto] md:items-center"
+              className="grid gap-6 rounded-2xl border border-white/10 bg-white/[0.08] backdrop-blur-xl p-7 transition duration-300 hover:border-cyan-300/30 hover:bg-white/[0.07] md:grid-cols-[120px_1fr_auto] md:items-center"
             >
               <div>
-                <p className="text-3xl font-extrabold text-cyan-300">
+                <p className="text-3xl font-semibold text-cyan-300">
                   {publication.year}
                 </p>
 
@@ -125,7 +125,7 @@ function Publications({ language }) {
               </div>
 
               <div>
-                <h3 className="mb-3 text-xl font-extrabold leading-8 md:text-2xl">
+                <h3 className="mb-3 text-xl font-display font-medium leading-8 md:text-2xl">
                   {publication.title}
                 </h3>
 
@@ -142,7 +142,7 @@ function Publications({ language }) {
                 href={publication.url}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-3 whitespace-nowrap font-extrabold text-cyan-300 transition hover:gap-5"
+                className="inline-flex items-center gap-3 whitespace-nowrap font-semibold text-cyan-300 transition hover:gap-5"
               >
                 {content.read}
                 <span aria-hidden="true">→</span>
