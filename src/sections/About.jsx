@@ -100,11 +100,11 @@ function About({ language }) {
 
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-16 text-center">
-            <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
+            <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
               {content.label}
             </p>
 
-            <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
+            <h2 className="mb-6 text-4xl font-extrabold bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
               {content.title}
             </h2>
 
@@ -120,7 +120,7 @@ function About({ language }) {
                   key={stat.label}
                   className="rounded-2xl border border-white/10 bg-gradient-to-br from-cyan-400/[0.08] to-violet-500/[0.08] p-6"
                 >
-                  <p className="font-display text-3xl font-light text-cyan-300 md:text-4xl">
+                  <p className="bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 bg-clip-text text-3xl font-black text-transparent md:text-4xl">
                     {stat.value}
                   </p>
                   <p className="mt-2 text-sm font-semibold leading-6 text-slate-300">
@@ -177,7 +177,7 @@ function About({ language }) {
                     <card.icon aria-hidden="true" />
                   </span>
 
-                  <h3 className="mb-3 text-xl font-display font-medium text-white">
+                  <h3 className="mb-3 text-xl font-extrabold text-white">
                     {card.title}
                   </h3>
 

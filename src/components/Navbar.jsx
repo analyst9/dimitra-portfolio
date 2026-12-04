@@ -102,7 +102,7 @@ function Navbar({ language, setLanguage }) {
           type="button"
           onClick={() => go("home")}
           aria-label="Dimitra Lamprou"
-          className="font-display text-3xl italic tracking-tight bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 bg-clip-text pr-1 text-transparent"
+          className="bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 bg-clip-text text-3xl font-black tracking-tight text-transparent"
         >
           DL
         </button>
@@ -117,7 +117,7 @@ function Navbar({ language, setLanguage }) {
                 go(id);
               }}
               aria-current={active === id ? "true" : undefined}
-              className={`relative rounded-full px-3.5 py-2 text-[15px] font-medium transition xl:px-4 ${
+              className={`relative rounded-full px-3.5 py-2 text-[15px] font-bold transition xl:px-4 ${
                 active === id ? "text-white" : "text-slate-300 hover:text-white"
               }`}
             >
@@ -169,7 +169,7 @@ function Navbar({ language, setLanguage }) {
                       e.preventDefault();
                       go(id);
                     }}
-                    className={`block rounded-2xl px-4 py-3 text-lg font-medium transition ${
+                    className={`block rounded-2xl px-4 py-3 text-lg font-bold transition ${
                       active === id
                         ? "bg-white/10 text-cyan-300"
                         : "text-slate-200 hover:bg-white/5"

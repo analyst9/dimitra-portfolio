@@ -114,11 +114,11 @@ function Research({ language }) {
 
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-16 max-w-4xl">
-            <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
+            <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
               {content.label}
             </p>
 
-            <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
+            <h2 className="mb-6 text-4xl font-extrabold bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
               {content.title}
             </h2>
 
@@ -136,11 +136,11 @@ function Research({ language }) {
 
             <div className="relative z-10 grid gap-8 lg:grid-cols-[1.3fr_0.7fr]">
               <div>
-                <p className="mb-4 text-sm font-semibold tracking-[0.3em] text-violet-300">
+                <p className="mb-4 text-sm font-extrabold tracking-[0.3em] text-violet-300">
                   {content.phdLabel}
                 </p>
 
-                <h3 className="mb-6 text-3xl font-display font-medium md:text-4xl">
+                <h3 className="mb-6 text-3xl font-extrabold md:text-4xl">
                   {content.phdTitle}
                 </h3>
 
@@ -155,7 +155,7 @@ function Research({ language }) {
                     {content.universityLabel}
                   </p>
 
-                  <p className="mt-2 text-xl font-semibold">
+                  <p className="mt-2 text-xl font-extrabold">
                     {content.university}
                   </p>
                 </div>
@@ -167,7 +167,7 @@ function Research({ language }) {
                     {content.departmentLabel}
                   </p>
 
-                  <p className="mt-2 text-xl font-semibold">
+                  <p className="mt-2 text-xl font-extrabold">
                     {content.department}
                   </p>
                 </div>
@@ -175,7 +175,7 @@ function Research({ language }) {
             </div>
           </div>
 
-          <h3 className="mb-8 text-3xl font-display font-medium">
+          <h3 className="mb-8 text-3xl font-extrabold">
             {content.interestsTitle}
           </h3>
 
@@ -208,14 +208,14 @@ function Research({ language }) {
 
                 <div className="relative z-10">
                   <div className="mb-6 flex items-center justify-between">
-                    <span className="text-sm font-semibold tracking-[0.25em] text-cyan-300">
+                    <span className="text-sm font-extrabold tracking-[0.25em] text-cyan-300">
                       {interest.number}
                     </span>
 
                     <span className="h-2.5 w-2.5 rounded-full bg-cyan-300 shadow-[0_0_18px_rgba(169,184,255,.8)] transition duration-300" />
                   </div>
 
-                  <h4 className="mb-4 text-2xl font-display font-medium text-white">
+                  <h4 className="mb-4 text-2xl font-extrabold text-white">
                     {interest.title}
                   </h4>
 

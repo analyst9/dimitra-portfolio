@@ -157,10 +157,10 @@ function Services({ language }) {
       <FadeInSection>
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-12 max-w-4xl">
-            <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
+            <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
               {content.label}
             </p>
-            <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
+            <h2 className="mb-6 text-4xl font-extrabold bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
               {content.title}
             </h2>
             <p className="text-lg leading-8 text-slate-300 md:text-xl">
@@ -169,14 +169,14 @@ function Services({ language }) {
           </div>
 
           <div className="mb-14">
-            <h3 className="mb-5 text-sm font-semibold uppercase tracking-[0.25em] text-violet-300">
+            <h3 className="mb-5 text-sm font-extrabold uppercase tracking-[0.25em] text-violet-300">
               {content.forWhoTitle}
             </h3>
             <div className="flex flex-wrap gap-3">
               {content.forWho.map((item) => (
                 <span
                   key={item}
-                  className="rounded-full border border-white/10 bg-white/[0.08] backdrop-blur-xl px-4 py-2 font-semibold text-slate-200"
+                  className="rounded-full border border-white/10 bg-white/[0.08] backdrop-blur-xl px-4 py-2 font-extrabold text-slate-200"
                 >
                   {item}
                 </span>
@@ -184,7 +184,7 @@ function Services({ language }) {
             </div>
           </div>
 
-          <h3 className="mb-6 text-3xl font-display font-medium">{content.featuresTitle}</h3>
+          <h3 className="mb-6 text-3xl font-extrabold">{content.featuresTitle}</h3>
           <div className="mb-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {content.features.map(({ icon: Icon, title, text }) => (
               <article
@@ -194,36 +194,36 @@ function Services({ language }) {
                 <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl border border-white/10 bg-gradient-to-br from-cyan-400/15 to-violet-500/15 text-xl text-cyan-300 transition">
                   <Icon aria-hidden="true" />
                 </div>
-                <h4 className="mb-2 text-xl font-display font-medium">{title}</h4>
+                <h4 className="mb-2 text-xl font-extrabold">{title}</h4>
                 <p className="leading-7 text-slate-300">{text}</p>
               </article>
             ))}
           </div>
 
-          <h3 className="mb-6 text-3xl font-display font-medium">{content.processTitle}</h3>
+          <h3 className="mb-6 text-3xl font-extrabold">{content.processTitle}</h3>
           <ol className="mb-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {content.process.map((step, index) => (
               <li
                 key={step.title}
                 className="rounded-2xl border border-white/10 bg-white/[0.06] p-6"
               >
-                <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-cyan-300 to-violet-300 font-semibold text-slate-950">
+                <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-cyan-300 to-violet-300 font-black text-slate-950">
                   {index + 1}
                 </span>
-                <h4 className="mb-2 text-xl font-display font-medium">{step.title}</h4>
+                <h4 className="mb-2 text-xl font-extrabold">{step.title}</h4>
                 <p className="leading-7 text-slate-300">{step.text}</p>
               </li>
             ))}
           </ol>
 
           <div className="flex flex-col items-start gap-6 rounded-2xl border border-cyan-300/20 bg-gradient-to-r from-cyan-400/10 to-violet-500/10 p-7 md:flex-row md:items-center md:justify-between md:p-10">
-            <p className="font-display text-2xl italic leading-snug text-cyan-100 md:text-3xl">
+            <p className="text-xl font-extrabold leading-snug md:text-2xl">
               {content.exampleNote}
             </p>
             <div className="flex flex-wrap gap-3">
               <a
                 href={mailto}
-                className="inline-flex items-center gap-3 whitespace-nowrap rounded-full bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 text-slate-950 hover:brightness-110 px-6 py-4 font-semibold shadow-[0_10px_35px_rgba(169,184,255,0.2)] transition hover:-translate-y-1"
+                className="inline-flex items-center gap-3 whitespace-nowrap rounded-full bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 text-slate-950 hover:brightness-110 px-6 py-4 font-extrabold shadow-[0_10px_35px_rgba(169,184,255,0.2)] transition hover:-translate-y-1"
               >
                 <FaEnvelope aria-hidden="true" />
                 {content.cta}
@@ -234,7 +234,7 @@ function Services({ language }) {
                   e.preventDefault();
                   scrollToSection("contact");
                 }}
-                className="whitespace-nowrap rounded-full border border-white/20 bg-white/10 px-6 py-4 font-semibold transition hover:-translate-y-1 hover:bg-white/15"
+                className="whitespace-nowrap rounded-full border border-white/20 bg-white/10 px-6 py-4 font-extrabold transition hover:-translate-y-1 hover:bg-white/15"
               >
                 {content.ctaSecondary}
               </a>

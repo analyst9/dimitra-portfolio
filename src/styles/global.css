@@ -4,7 +4,6 @@
    Τα ονόματα cyan/violet διατηρούνται ώστε να αλλάζει όλο το site από εδώ. */
 @theme {
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  --font-display: "Noto Serif Display", "Noto Serif", Georgia, serif;
 
   /* βαθύ ίντιγκο (slate-950/900) και ήπιες αποχρώσεις μπλε (cyan-*) και μωβ (violet-*) */
   --color-slate-950: #1c1f5e;

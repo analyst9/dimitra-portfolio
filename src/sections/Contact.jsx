@@ -120,11 +120,11 @@ function Contact({ language }) {
 
           <div className="relative mx-auto max-w-7xl">
             <div className="mx-auto mb-16 max-w-4xl text-center">
-              <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
+              <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
                 {content.label}
               </p>
 
-              <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
+              <h2 className="mb-6 text-4xl font-extrabold bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
                 {content.title}
               </h2>
 
@@ -141,7 +141,7 @@ function Contact({ language }) {
               <div className="relative z-10">
                 <div className="mb-10 grid items-start gap-8 lg:grid-cols-[1fr_auto]">
                   <div>
-                    <h3 className="mb-4 text-3xl font-display font-medium">
+                    <h3 className="mb-4 text-3xl font-extrabold">
                       {content.cardTitle}
                     </h3>
 
@@ -196,11 +196,11 @@ function Contact({ language }) {
                           </div>
 
                           <div className="min-w-0 flex-1">
-                            <p className="mb-1 text-sm font-semibold uppercase tracking-[0.18em] text-cyan-300">
+                            <p className="mb-1 text-sm font-extrabold uppercase tracking-[0.18em] text-cyan-300">
                               {content[link.labelKey]}
                             </p>
 
-                            <p className="truncate text-lg font-semibold text-white">
+                            <p className="truncate text-lg font-extrabold text-white">
                               {link.value}
                             </p>
 
@@ -221,7 +221,7 @@ function Contact({ language }) {
                     {content.locationLabel}
                   </p>
 
-                  <p className="text-base font-semibold text-slate-200">
+                  <p className="text-base font-extrabold text-slate-200">
                     {content.location}
                   </p>
                 </div>

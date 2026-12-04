@@ -103,26 +103,25 @@ function Hero({ language }) {
         transition={{ duration: 0.9, ease: "easeOut" }}
         className="order-2 md:order-1"
       >
-        <p className="mb-6 flex items-center gap-4 text-sm font-medium uppercase tracking-[0.3em] text-cyan-300">
-          <span aria-hidden="true" className="h-px w-10 bg-cyan-300/60" />
+        <p className="mb-4 text-lg font-bold text-cyan-100 md:text-xl">
           {content.hello}
         </p>
 
-        <h1 className="mb-8 font-display text-6xl font-light leading-[0.98] tracking-tight text-cyan-50 sm:text-7xl lg:text-8xl">
+        <h1 className="mb-6 text-5xl font-black leading-[1.05] text-white sm:text-6xl lg:text-7xl xl:text-8xl">
           {content.firstName}
           <br />
-          <span className="bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 bg-clip-text pr-3 italic text-transparent">{content.lastName}</span>
+          <span className="bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 bg-clip-text text-transparent">{content.lastName}</span>
         </h1>
 
         <p
           aria-live="off"
-          className="mb-7 min-h-[36px] text-xl font-light tracking-wide text-slate-200 sm:text-2xl"
+          className="mb-6 min-h-[84px] text-2xl font-extrabold leading-tight text-cyan-300 sm:min-h-[48px] sm:text-3xl lg:text-4xl"
         >
           {typedText}
-          <span className="ml-0.5 animate-pulse font-thin text-cyan-300">|</span>
+          <span className="ml-1 animate-pulse text-cyan-200">|</span>
         </p>
 
-        <p className="mb-10 max-w-xl border-l border-cyan-300/40 pl-5 font-display text-xl italic leading-relaxed text-slate-300 md:text-2xl">
+        <p className="mb-8 max-w-xl text-lg leading-relaxed text-slate-200 md:text-xl">
           {content.motto}
         </p>
 
@@ -133,7 +132,7 @@ function Hero({ language }) {
               e.preventDefault();
               scrollToSection("about");
             }}
-            className="whitespace-nowrap rounded-full bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 px-7 py-3.5 text-center font-semibold tracking-wide text-slate-950 shadow-[0_10px_40px_rgba(196,160,255,0.45)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_50px_rgba(196,160,255,0.6)]"
+            className="whitespace-nowrap rounded-full bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 px-7 py-3.5 text-center font-extrabold text-slate-950 shadow-[0_10px_40px_rgba(196,160,255,0.45)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_50px_rgba(196,160,255,0.6)]"
           >
             {content.explore}
           </a>
@@ -144,7 +143,7 @@ function Hero({ language }) {
               e.preventDefault();
               scrollToSection("cv");
             }}
-            className="whitespace-nowrap rounded-full border border-white/25 bg-white/10 px-7 py-3.5 text-center font-semibold tracking-wide text-white backdrop-blur-xl transition-colors duration-300 hover:border-cyan-300 hover:bg-cyan-300/10"
+            className="whitespace-nowrap rounded-full border border-white/25 bg-white/10 px-7 py-3.5 text-center font-extrabold text-white backdrop-blur-xl transition-colors duration-300 hover:border-cyan-300 hover:bg-cyan-300/10"
           >
             {content.cv}
           </a>

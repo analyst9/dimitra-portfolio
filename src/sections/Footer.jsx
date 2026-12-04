@@ -31,7 +31,7 @@ function Footer({ language }) {
     <footer className="border-t border-white/10 px-6 py-10 text-slate-400 sm:px-8 md:px-16 xl:px-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div>
-          <p className="text-lg font-semibold text-white">
+          <p className="text-lg font-extrabold text-white">
             {language === "el" ? "Δήμητρα Λάμπρου" : "Dimitra Lamprou"}
           </p>
           <p className="mt-1 text-sm">{text.role}</p>

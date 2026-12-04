@@ -21,7 +21,7 @@ function LanguageSwitcher({ language, setLanguage }) {
             aria-label={option.label}
             aria-pressed={selected}
             onClick={() => setLanguage(option.id)}
-            className={`rounded-full px-3 py-1.5 text-sm font-semibold transition ${
+            className={`rounded-full px-3 py-1.5 text-sm font-extrabold transition ${
               selected
                 ? "bg-gradient-to-r from-cyan-300 to-violet-300 text-slate-950"
                 : "text-slate-300 hover:text-white"

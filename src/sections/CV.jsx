@@ -37,7 +37,7 @@ function TimelineItem({ item, presentLabel }) {
         )}
       </div>
 
-      <h4 className="text-xl font-display font-medium leading-snug text-white md:text-2xl">
+      <h4 className="text-xl font-extrabold leading-snug text-white md:text-2xl">
         {item.title}
       </h4>
 
@@ -63,7 +63,7 @@ function TimelineItem({ item, presentLabel }) {
 function SideCard({ icon: Icon, title, children }) {
   return (
     <div className="rounded-2xl border border-white/10 bg-white/[0.08] backdrop-blur-xl p-6 backdrop-blur-xl">
-      <h4 className="mb-4 flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.18em] text-cyan-300">
+      <h4 className="mb-4 flex items-center gap-3 text-sm font-extrabold uppercase tracking-[0.18em] text-cyan-300">
         <Icon aria-hidden="true" className="text-base" />
         {title}
       </h4>
@@ -93,10 +93,10 @@ function CV({ language }) {
       <FadeInSection>
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-12 max-w-4xl">
-            <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
+            <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
               {content.label}
             </p>
-            <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
+            <h2 className="mb-6 text-4xl font-extrabold bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
               {content.title}
             </h2>
             <p className="text-lg leading-8 text-slate-300 md:text-xl">
@@ -105,7 +105,7 @@ function CV({ language }) {
           </div>
 
           <div className="mb-10 rounded-2xl border border-white/10 bg-gradient-to-br from-cyan-400/[0.07] to-violet-500/[0.07] p-7 md:p-10">
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-violet-300">
+            <h3 className="mb-4 text-sm font-extrabold uppercase tracking-[0.25em] text-violet-300">
               {content.profileTitle}
             </h3>
             <p className="text-lg leading-8 text-slate-200">{content.profile}</p>
@@ -125,7 +125,7 @@ function CV({ language }) {
                     role="tab"
                     aria-selected={tab === id}
                     onClick={() => setTab(id)}
-                    className={`relative flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition md:text-base ${
+                    className={`relative flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-extrabold transition md:text-base ${
                       tab === id ? "text-slate-950" : "text-slate-300 hover:text-white"
                     }`}
                   >
@@ -213,7 +213,7 @@ function CV({ language }) {
                   {content.soft.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-full border border-white/10 bg-white/[0.08] backdrop-blur-xl px-3 py-1.5 text-sm font-semibold text-slate-200"
+                      className="rounded-full border border-white/10 bg-white/[0.08] backdrop-blur-xl px-3 py-1.5 text-sm font-extrabold text-slate-200"
                     >
                       {skill}
                     </span>
