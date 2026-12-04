@@ -1,5 +1,35 @@
 @import "tailwindcss";
 
+/* Κομψή παλέτα: βαθύ μπλε-μωβ φόντο + ήπιο περιγιαλί/λεβάντα.
+   Τα ονόματα cyan/violet διατηρούνται ώστε να αλλάζει όλο το site από εδώ. */
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-display: "Noto Serif Display", "Noto Serif", Georgia, serif;
+
+  /* βαθύ ίντιγκο (slate-950/900) και ήπιες αποχρώσεις μπλε (cyan-*) και μωβ (violet-*) */
+  --color-slate-950: #1c1f5e;
+  --color-slate-900: #262877;
+  --color-slate-400: #b3b8e3;
+  --color-slate-500: #9499cc;
+
+  --color-cyan-50: #f0f2ff;
+  --color-cyan-100: #e0e6ff;
+  --color-cyan-200: #c6d0ff;
+  --color-cyan-300: #aab9ff;
+  --color-cyan-400: #8fa1f7;
+  --color-cyan-500: #7787f0;
+  --color-cyan-600: #6270e0;
+
+  --color-violet-200: #e6d8ff;
+  --color-violet-300: #d1b8ff;
+  --color-violet-400: #ba9bf7;
+  --color-violet-500: #a17ff0;
+  --color-violet-600: #8c66e6;
+
+  --color-pink-300: #ffa6d5;
+  --color-pink-400: #ff7cc0;
+}
+
 html,
 body,
 #root {
@@ -9,9 +39,11 @@ body,
 }
 
 body {
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  background: #020617;
-  color: white;
+  font-family: var(--font-sans);
+  background-color: #252a7a;
+  background-image: linear-gradient(135deg, #18206b 0%, #2a2380 50%, #3d1f78 100%);
+  background-attachment: fixed;
+  color: #f5f1ea;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -21,18 +53,66 @@ html {
   scroll-padding-top: 100px;
 }
 
+/* Οι διακοσμητικές θολές «λάμψεις» πιο διακριτικές */
+.blur-3xl {
+  opacity: 0.8;
+}
+
 ::selection {
-  background: rgba(34, 211, 238, 0.35);
+  background: rgba(170, 185, 255, 0.35);
   color: white;
 }
 
 :focus-visible {
-  outline: 2px solid #67e8f9;
+  outline: 2px solid #aab9ff;
   outline-offset: 3px;
 }
+
+/* Κινούμενο φόντο: απαλές λάμψεις μπλε, μωβ και ροζ */
+.aurora {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.aurora-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.55;
+  will-change: transform;
+}
+.aurora-1 {
+  width: 55vw; height: 55vw; left: -15vw; top: -15vw;
+  background: #4f7cff;
+  animation: drift1 22s ease-in-out infinite alternate;
+}
+.aurora-2 {
+  width: 50vw; height: 50vw; right: -15vw; top: 20vh;
+  background: #9b5cff;
+  animation: drift2 26s ease-in-out infinite alternate;
+}
+.aurora-3 {
+  width: 40vw; height: 40vw; left: 25vw; bottom: -20vw;
+  background: #ff6fb5;
+  opacity: 0.3;
+  animation: drift3 30s ease-in-out infinite alternate;
+}
+@keyframes drift1 { to { transform: translate(18vw, 14vh) scale(1.15); } }
+@keyframes drift2 { to { transform: translate(-20vw, 10vh) scale(0.9); } }
+@keyframes drift3 { to { transform: translate(-12vw, -18vh) scale(1.2); } }
+
+/* περιεχόμενο πάνω από το φόντο */
+#main, header, footer { position: relative; z-index: 1; }
+header.fixed { position: fixed; z-index: 50; }
+
+/* γυάλινη υφή στις κάρτες */
+.backdrop-blur-xl { -webkit-backdrop-filter: blur(24px); }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+  .aurora-blob { animation: none; }
 }

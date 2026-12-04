@@ -31,7 +31,7 @@ function Footer({ language }) {
     <footer className="border-t border-white/10 px-6 py-10 text-slate-400 sm:px-8 md:px-16 xl:px-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div>
-          <p className="text-lg font-extrabold text-white">
+          <p className="text-lg font-semibold text-white">
             {language === "el" ? "Δήμητρα Λάμπρου" : "Dimitra Lamprou"}
           </p>
           <p className="mt-1 text-sm">{text.role}</p>
@@ -49,7 +49,7 @@ function Footer({ language }) {
               title={label}
               target={href.startsWith("mailto") ? undefined : "_blank"}
               rel={href.startsWith("mailto") ? undefined : "noopener noreferrer"}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.05] text-lg text-slate-300 transition hover:-translate-y-1 hover:border-cyan-300/40 hover:text-cyan-300"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.08] backdrop-blur-xl text-lg text-slate-300 transition hover:-translate-y-1 hover:border-cyan-300/40 hover:text-cyan-300"
             >
               <Icon />
             </a>
@@ -60,7 +60,7 @@ function Footer({ language }) {
             onClick={() => scrollToSection("home")}
             aria-label={text.top}
             title={text.top}
-            className="ml-2 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-r from-cyan-400 to-violet-500 text-slate-950 transition hover:-translate-y-1"
+            className="ml-2 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-r from-cyan-300 to-violet-300 text-slate-950 transition hover:-translate-y-1"
           >
             <FaArrowUp />
           </button>

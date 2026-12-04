@@ -95,39 +95,34 @@ function Hero({ language }) {
   return (
     <section
       id="home"
-      className="mx-auto grid min-h-[100svh] max-w-7xl grid-cols-1 items-center gap-12 px-6 pb-16 pt-28 sm:px-8 md:grid-cols-[1.1fr_0.9fr] md:pt-32 lg:gap-16"
+      className="relative mx-auto grid min-h-[100svh] max-w-7xl grid-cols-1 items-center gap-14 px-6 pb-20 pt-32 sm:px-8 md:grid-cols-[1.15fr_0.85fr] md:pt-36 lg:gap-20"
     >
       <motion.div
-        initial={{ opacity: 0, x: -40 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{
-          duration: 0.9,
-          ease: "easeOut",
-        }}
+        initial={{ opacity: 0, y: 24 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.9, ease: "easeOut" }}
+        className="order-2 md:order-1"
       >
-        <p className="mb-4 text-lg font-bold text-cyan-100 md:text-xl">
+        <p className="mb-6 flex items-center gap-4 text-sm font-medium uppercase tracking-[0.3em] text-cyan-300">
+          <span aria-hidden="true" className="h-px w-10 bg-cyan-300/60" />
           {content.hello}
         </p>
 
-        <h1 className="mb-6 text-5xl font-black leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl">
-          <span className="bg-gradient-to-r from-white via-cyan-100 to-violet-300 bg-clip-text text-transparent">
-            {content.firstName}
-            <br />
-            {content.lastName}
-          </span>
+        <h1 className="mb-8 font-display text-6xl font-light leading-[0.98] tracking-tight text-cyan-50 sm:text-7xl lg:text-8xl">
+          {content.firstName}
+          <br />
+          <span className="bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 bg-clip-text pr-3 italic text-transparent">{content.lastName}</span>
         </h1>
 
         <p
           aria-live="off"
-          className="mb-6 min-h-[84px] text-2xl font-extrabold leading-tight text-cyan-300 sm:min-h-[48px] sm:text-3xl lg:text-4xl"
+          className="mb-7 min-h-[36px] text-xl font-light tracking-wide text-slate-200 sm:text-2xl"
         >
           {typedText}
-          <span className="ml-1 animate-pulse text-cyan-200">
-            |
-          </span>
+          <span className="ml-0.5 animate-pulse font-thin text-cyan-300">|</span>
         </p>
 
-        <p className="mb-8 max-w-xl text-lg leading-relaxed text-slate-200 md:text-xl">
+        <p className="mb-10 max-w-xl border-l border-cyan-300/40 pl-5 font-display text-xl italic leading-relaxed text-slate-300 md:text-2xl">
           {content.motto}
         </p>
 
@@ -138,7 +133,7 @@ function Hero({ language }) {
               e.preventDefault();
               scrollToSection("about");
             }}
-            className="whitespace-nowrap rounded-full bg-gradient-to-r from-cyan-500 to-violet-600 px-6 py-4 text-center font-extrabold shadow-[0_10px_35px_rgba(34,211,238,0.2)] transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_15px_40px_rgba(34,211,238,0.35)]"
+            className="whitespace-nowrap rounded-full bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 px-7 py-3.5 text-center font-semibold tracking-wide text-slate-950 shadow-[0_10px_40px_rgba(196,160,255,0.45)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_50px_rgba(196,160,255,0.6)]"
           >
             {content.explore}
           </a>
@@ -149,7 +144,7 @@ function Hero({ language }) {
               e.preventDefault();
               scrollToSection("cv");
             }}
-            className="whitespace-nowrap rounded-full border border-white/20 bg-white/10 px-6 py-4 text-center font-extrabold backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:border-cyan-300/40 hover:bg-white/15"
+            className="whitespace-nowrap rounded-full border border-white/25 bg-white/10 px-7 py-3.5 text-center font-semibold tracking-wide text-white backdrop-blur-xl transition-colors duration-300 hover:border-cyan-300 hover:bg-cyan-300/10"
           >
             {content.cv}
           </a>
@@ -157,37 +152,30 @@ function Hero({ language }) {
       </motion.div>
 
       <motion.div
-        className="flex justify-center md:justify-end"
-        initial={{ opacity: 0, x: 40 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{
-          duration: 1,
-          ease: "easeOut",
-        }}
+        className="order-1 flex justify-center md:order-2 md:justify-end"
+        initial={{ opacity: 0, y: 24 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.1, ease: "easeOut", delay: 0.15 }}
       >
-        <motion.div
-          className="relative w-full max-w-[240px] sm:max-w-[280px] lg:max-w-[320px]"
-          animate={{
-            y: [0, -12, 0],
-            rotate: [0, 0.5, 0],
-          }}
-          transition={{
-            duration: 5,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-        >
-          <div className="absolute inset-0 rounded-[36px] bg-cyan-400/20 blur-3xl" />
-
-          <img
-            src={heroImg}
-            alt="Dimitra Lamprou"
-            width="444"
-            height="514"
-            fetchPriority="high"
-            className="relative aspect-[444/514] w-full rounded-[36px] border border-white/10 object-cover object-center shadow-[0_25px_80px_rgba(34,211,238,0.18)]"
+        <div className="relative w-full max-w-[260px] sm:max-w-[320px] lg:max-w-[380px]">
+          {/* φωτεινή λάμψη πίσω από τη φωτογραφία */}
+          <div
+            aria-hidden="true"
+            className="absolute -inset-6 rounded-t-full bg-gradient-to-br from-cyan-400/50 via-violet-500/50 to-pink-400/50 blur-2xl"
           />
-        </motion.div>
+          {/* πλαίσιο σε διαβάθμιση */}
+          <div className="relative rounded-t-full bg-gradient-to-br from-cyan-300 via-violet-300 to-pink-300 p-[3px] shadow-[0_30px_80px_rgba(20,10,60,0.5)]">
+            <img
+              src={heroImg}
+              alt={language === "el" ? "Δήμητρα Λάμπρου" : "Dimitra Lamprou"}
+              width="800"
+              height="1000"
+              fetchPriority="high"
+              className="aspect-[4/5] w-full rounded-t-full object-cover object-[50%_30%]"
+            />
+          </div>
+
+        </div>
       </motion.div>
     </section>
   );

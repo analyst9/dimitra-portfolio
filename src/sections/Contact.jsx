@@ -120,11 +120,11 @@ function Contact({ language }) {
 
           <div className="relative mx-auto max-w-7xl">
             <div className="mx-auto mb-16 max-w-4xl text-center">
-              <p className="mb-4 text-sm font-extrabold tracking-[0.35em] text-cyan-300">
+              <p className="mb-4 text-sm font-semibold tracking-[0.35em] text-cyan-300">
                 {content.label}
               </p>
 
-              <h2 className="mb-6 text-4xl font-extrabold md:text-6xl">
+              <h2 className="mb-6 text-4xl font-display font-normal tracking-tight bg-gradient-to-r from-white via-cyan-100 to-violet-200 bg-clip-text text-transparent pb-1 md:text-6xl">
                 {content.title}
               </h2>
 
@@ -133,7 +133,7 @@ function Contact({ language }) {
               </p>
             </div>
 
-            <div className="relative overflow-hidden rounded-[40px] border border-white/10 bg-white/[0.05] p-7 shadow-[0_30px_100px_rgba(15,23,42,0.45)] backdrop-blur-xl md:p-12">
+            <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.08] backdrop-blur-xl p-7 shadow-[0_30px_100px_rgba(15,23,42,0.45)] backdrop-blur-xl md:p-12">
               <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl" />
 
               <div className="pointer-events-none absolute -bottom-24 -right-20 h-72 w-72 rounded-full bg-violet-500/15 blur-3xl" />
@@ -141,7 +141,7 @@ function Contact({ language }) {
               <div className="relative z-10">
                 <div className="mb-10 grid items-start gap-8 lg:grid-cols-[1fr_auto]">
                   <div>
-                    <h3 className="mb-4 text-3xl font-extrabold">
+                    <h3 className="mb-4 text-3xl font-display font-medium">
                       {content.cardTitle}
                     </h3>
 
@@ -172,16 +172,16 @@ function Contact({ language }) {
                           group
                           relative
                           overflow-hidden
-                          rounded-[28px]
+                          rounded-2xl
                           border
                           border-white/10
-                          bg-slate-900/60
+                          bg-white/[0.06]
                           p-6
                           transition-all
                           duration-500
-                          hover:-translate-y-2
+                          hover:-translate-y-1
                           hover:border-cyan-300/40
-                          hover:shadow-[0_20px_60px_rgba(34,211,238,.14)]
+                          hover:shadow-[0_20px_60px_rgba(169,184,255,.14)]
                         "
                       >
                         <div className="pointer-events-none absolute inset-0 opacity-0 transition duration-500 group-hover:opacity-100">
@@ -191,16 +191,16 @@ function Contact({ language }) {
                         </div>
 
                         <div className="relative z-10 flex items-center gap-5">
-                          <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.06] text-2xl text-cyan-300 transition duration-300 group-hover:scale-110 group-hover:border-cyan-300/30">
+                          <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.08] backdrop-blur-xl text-2xl text-cyan-300 transition duration-300 group-hover:border-cyan-300/30">
                             <Icon />
                           </div>
 
                           <div className="min-w-0 flex-1">
-                            <p className="mb-1 text-sm font-extrabold uppercase tracking-[0.18em] text-cyan-300">
+                            <p className="mb-1 text-sm font-semibold uppercase tracking-[0.18em] text-cyan-300">
                               {content[link.labelKey]}
                             </p>
 
-                            <p className="truncate text-lg font-extrabold text-white">
+                            <p className="truncate text-lg font-semibold text-white">
                               {link.value}
                             </p>
 
